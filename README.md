@@ -4,12 +4,7 @@ number theory & questionable amounts of coffee.
 
 <p align="center"><img src="./assets/peer-review-cats.svg" width="380" alt="Two cats reviewing a proof" /></p>
 
-$$
-\operatorname{Ti}_2(n)\notin\mathbb Q\qquad\text{for almost all }n\in\mathbb N.
-$$
+<p align="center"><b>Ti₂(n) ∉ ℚ</b> &nbsp; for almost all n ∈ ℕ.</p>
+<p align="center"><b>Li₂(−n) ∉ ℚ</b> &nbsp; for almost all n ∈ ℕ.</p>
 
-$$
-\operatorname{Li}_2(-n)\notin\mathbb Q\qquad\text{for almost all }n\in\mathbb N.
-$$
-
-<sub>density-one results · preprint</sub>
+<p align="center"><sub>density-one results · preprint</sub></p>
