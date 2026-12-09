@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="218" viewBox="0 0 720 218" role="img" aria-label="Two cats discuss a proof. One says obvious; the other asks for a citation.">
+<title>Peer review, feline edition</title>
+<rect x="1" y="1" width="718" height="216" rx="16" fill="#f5f2e9" stroke="#d6d0c3"/>
+<path d="M360 22v174" stroke="#d6d0c3" stroke-dasharray="4 6"/>
+<g font-family="monospace" fill="#35352f" text-anchor="middle">
+<text x="180" y="28" font-size="13">author</text><text x="540" y="28" font-size="13">referee 2</text>
+<rect x="99" y="39" width="162" height="38" rx="10" fill="#fffdfa" stroke="#bdb6a7"/><path d="m174 77 6 9 8-9" fill="#fffdfa" stroke="#bdb6a7"/>
+<text x="180" y="63" font-size="16">trivial.</text>
+<rect x="439" y="39" width="202" height="38" rx="10" fill="#fffdfa" stroke="#bdb6a7"/><path d="m534 77 6 9 8-9" fill="#fffdfa" stroke="#bdb6a7"/>
+<text x="540" y="63" font-size="16">citation needed.</text>
+</g>
+<g transform="translate(180 133)" stroke="#393730" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-52 2Q-58-16-49-42L-22-24Q0-33 22-24L49-42Q58-16 52 2Q58 36 0 37Q-58 36-52 2Z" fill="#e9aa63"/>
+<path d="m-44-30 17 12m71-12-17 12M-9-28l5 11m9-11-3 11" stroke="#a76736" stroke-width="4"/>
+<path d="M-32 0q8 7 17 0m30 0q8 7 17 0" fill="none"/>
+<path d="m-4 13 4 3 4-3Z" fill="#b95c62"/><path d="M0 16v5q-7 7-13 0m13 0q7 7 13 0M-39 15l-20-4m20 10-18 3m96-9 20-4m-20 10 18 3" fill="none"/>
+<path d="M-22 40h44" stroke="#393730"/>
+</g>
+<g transform="translate(540 133)" stroke="#393730" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-52 2Q-58-16-49-42L-22-24Q0-33 22-24L49-42Q58-16 52 2Q58 36 0 37Q-58 36-52 2Z" fill="#c4c7c5"/>
+<path d="m-44-30 17 12m71-12-17 12" stroke="#a47c81" stroke-width="4"/>
+<path d="M-36-3h23m26 0h23" stroke="#393730" stroke-width="3"/>
+<circle cx="-24" cy="2" r="7" fill="#faf7ec"/><circle cx="24" cy="2" r="7" fill="#faf7ec"/><circle cx="-24" cy="2" r="2.5" fill="#393730"/><circle cx="24" cy="2" r="2.5" fill="#393730"/>
+<path d="m-4 13 4 3 4-3Z" fill="#b95c62"/><path d="M0 16v6m-9 3h18M-39 15l-20-4m20 10-18 3m96-9 20-4m-20 10 18 3" fill="none"/>
+<path d="M-22 40h44" stroke="#393730"/>
+</g>
+<text x="360" y="198" text-anchor="middle" fill="#625b4e" font-family="monospace" font-size="12">mathematics, allegedly</text>
+</svg>
