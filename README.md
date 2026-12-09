@@ -1,168 +1,51 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="vitae0" width="100%" />
-</p>
+# vitae0
+
+Student working on number theory, special functions, and software. I like proofs, exact arithmetic, and making things that probably did not need to exist.
+
+[Repositories](https://github.com/vitae0?tab=repositories) · [Novus Collective](https://novuscollective.org)
 
 <p align="center">
-  <a href="https://github.com/vitae0?tab=repositories">repositories</a>
-  ·
-  <a href="https://novuscollective.org">novus collective</a>
+  <img src="./assets/peer-review-cats.svg" width="620" alt="An orange cat says trivial; a skeptical grey referee cat asks for a citation." />
 </p>
 
----
+## Mathematics
 
-## Hello
+Mostly transcendental numbers, irrationality and Diophantine approximation.
 
-I am an independent student researcher interested in mathematical analysis, number theory, and computational methods. My work combines theoretical investigation with exact computation, symbolic experimentation, and software development.
+### A result from my public preprint
 
-I maintain research notes, proof attempts, computational tools, and independent software projects. Mathematical claims are distinguished from conjectures and numerical observations.
+For every fixed positive integer $s$, the preprint establishes density-one irrationality for the inverse tangent polylogarithm and the polylogarithm on negative integers:
 
-<!-- QUOTE_START -->
-<p align="center"><i>“All things excellent are as difficult as they are rare.”</i><br>
-<sub>— Baruch Spinoza</sub></p>
-<!-- QUOTE_END -->
+$$
+\lim_{N\to\infty}\frac{\#\{1\le n\le N:\operatorname{Ti}_s(n)\in\mathbb Q\}}{N}=0.
+$$
 
-## Selected work
+$$
+\lim_{N\to\infty}\frac{\#\{1\le n\le N:\operatorname{Li}_s(-n)\in\mathbb Q\}}{N}=0.
+$$
 
-<table>
-<tr>
-<td width="50%" valign="top">
+For fixed $s\ge 2$, the same density-one conclusion holds for the real part of the principal polylogarithm:
 
-### [Mathematical research](https://github.com/vitae0/math)
+$$
+\lim_{N\to\infty}\frac{\#\{2\le n\le N:\Re\operatorname{Li}_s(n+i0)\in\mathbb Q\}}{N}=0.
+$$
 
-Research archive on odd zeta values, the Euler–Mascheroni constant, exact arithmetic, and proof verification.
+In short: the rational exceptions have natural density zero. This does not say that every individual value is irrational.
 
-**Active research**
+**Preprint:** [Irrationality of Re Li_s, Ti_s, and Related Functions at Almost All Positive Integers](https://doi.org/10.5281/zenodo.24047688) (2026, not peer reviewed). Also listed in the [bibliography of a related preprint](https://hexagonmath.org/2611.00432v1).
 
-</td>
-<td width="50%" valign="top">
+<!-- Publication policy: only include statements already disclosed in a public paper or preprint, with a source link and accurate review status. Do not include private research, unpublished theorem statements, proof ideas, or conjectural breakthroughs. -->
 
-### [ζ(5) research](https://github.com/vitae0/zeta)
+## Other things I make
 
-Researching about a potential irrationality proof via Apéry-style linear constructions.
+- [Novus Collective](https://novuscollective.org) — independent student collaboration.
+- [GazeType](https://github.com/vitae0/gazetype) — hands-free typing with a camera.
+- [Circuitry](https://github.com/vitae0/circuitry) — browser-based circuit simulation.
+- [linfo](https://github.com/vitae0/linfo) / [winfo](https://github.com/vitae0/winfo) — small system information tools.
+- [Games & simulations](https://github.com/vitae0/games) — browser experiments.
 
-**Active research**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Novus Collective](https://novuscollective.org)
-
-Independent student collaboration collective based on social benefit which I founded.
-
-
-
-</td>
-<td width="50%" valign="top">
-
-### [Noetica](https://github.com/vitae0/noetica)
-
-Experimental math focused AI orchestrating systems.
-
-**WIP · private**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [GazeType](https://github.com/vitae0/gazetype)
-
-Camera-based hands-free typing with gaze estimation, per-user calibration, and signal processing.
-
-
-
-</td>
-<td width="50%" valign="top">
-
-### [linfo](https://github.com/vitae0/linfo) / [winfo](https://github.com/vitae0/winfo)
-
-Terminal-first system information utilities for Linux and Windows.
-
-
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>More projects / experiments</b></summary>
-<br>
-
-#### Systems & tools
-
-- **Code Atlas** *(WIP · private)* — Tauri/Rust code reader for navigating files, symbols, and dependencies.
-- **[QueueGPT](https://github.com/vitae0/queuegpt)** — queues prompts while ChatGPT is still generating.
-- **LoviHub** *(WIP · private)* — local video-library desktop app.
-- **Focus Forge** *(WIP · private)* — local-first task board and focus timer.
-
-#### Science & math
-
-- **AthanorLab** *(WIP · private)* — programmable scientific simulation workbench.
-- **IPA Studio** *(WIP · private)* — speech acoustics, IPA estimation, and accent-model experiments.
-- **[Circuitry](https://github.com/vitae0/circuitry)** — browser circuit simulator.
-- **Football Prediction System** *(WIP · private)* — leakage-safe prediction and Monte Carlo tournament simulation.
-- **Research portals** — C/Python tooling for turning one-off calculations into reproducible datasets and runs.
-
-#### Apps
-
-- **Pace** *(WIP · private)* — academic planner built around structured topic and task data.
-- **Audra** *(WIP · private)* — music-discovery experiment.
-- **İyilik Pasaportu** *(WIP · private)* — social-impact project.
-- **inat-site** *(WIP · private)* — web experiment.
-
-#### Games & simulations
-
-- **[Games & simulations](https://github.com/vitae0/games)** — browser games and interactive scientific simulations.
-- **[KSpiel](https://github.com/vitae0/kspiel)** — strategy simulation about command, logistics, and politics.
-- **[Dungeon Ascendant](https://github.com/vitae0/funtest)** — dependency-free browser raycasting roguelike FPS.
-- **[Backrooms](https://github.com/vitae0/backrooms)** — browser environment/game experiment.
-- **[Dungeon](https://github.com/vitae0/dungeon)** — small browser-game experiment.
-
-</details>
-
-## Tech
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-<sub>LANGUAGES / SYSTEMS</sub>
-
-<p>
-  <a href="https://www.c-language.org/" title="C"><img src="https://skillicons.dev/icons?i=c" width="44" alt="C"></a>
-  <a href="https://isocpp.org/" title="C++"><img src="https://skillicons.dev/icons?i=cpp" width="44" alt="C++"></a>
-  <a href="https://learn.microsoft.com/dotnet/csharp/" title="C#"><img src="https://skillicons.dev/icons?i=cs" width="44" alt="C#"></a>
-  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="44" alt="Python"></a>
-  <a href="https://www.kernel.org/" title="Linux"><img src="https://skillicons.dev/icons?i=linux" width="44" alt="Linux"></a>
-</p>
-
-</td>
-<td width="33%" valign="top">
-
-<sub>WEB</sub>
-
-<p>
-  <a href="https://developer.mozilla.org/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=js" width="44" alt="JavaScript"></a>
-  <a href="https://www.typescriptlang.org/" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts" width="44" alt="TypeScript"></a>
-  <a href="https://react.dev/" title="React"><img src="https://skillicons.dev/icons?i=react" width="44" alt="React"></a>
-  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="44" alt="Node.js"></a>
-  <a href="https://developer.mozilla.org/docs/Web/HTML" title="HTML"><img src="https://skillicons.dev/icons?i=html" width="44" alt="HTML"></a>
-  <a href="https://developer.mozilla.org/docs/Web/CSS" title="CSS"><img src="https://skillicons.dev/icons?i=css" width="44" alt="CSS"></a>
-</p>
-
-</td>
-<td width="33%" valign="top">
-
-<sub>TOOLS</sub>
-
-<p>
-  <a href="https://www.gnu.org/software/bash/" title="Bash"><img src="https://skillicons.dev/icons?i=bash" width="44" alt="Bash"></a>
-  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="44" alt="Git"></a>
-  <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"></a>
-</p>
-
-</td>
-</tr>
-</table>
+```text
+ /\_/\ 
+( o.o )   currently checking the hypotheses
+ > ^ <
+```
